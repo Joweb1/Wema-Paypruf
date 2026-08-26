@@ -13,6 +13,8 @@ from app.core.database import SessionLocal, init_db
 from app.seed.initial_data import seed_initial_data
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Application startup and shutdown lifespan context."""
